@@ -15,8 +15,8 @@ public:
         }
 
         vector<pair<int,int>> v;
-        int mn = 1e9;
-        for(auto &x : items) mn = min(mn, x[1]);
+        int mini = 1e9;
+        for(auto &x : items) mini = min(mini, x[1]);
         
         for(auto &x : items){
             v.push_back({x[1], d[x[0]]});
@@ -26,12 +26,12 @@ public:
         long long ans = 0;
 
         for(auto &[p, d] : v){
-            if(p > 2LL*mn) break;
+            if(p > 2LL*mini) break;
             long long take = min(1LL*d, 1LL*budget/p);
             ans += 2*take;
             budget -= take*p;
         }
-        ans += budget/mn;
+        ans += budget/mini;
         return ans;
     }
 };
