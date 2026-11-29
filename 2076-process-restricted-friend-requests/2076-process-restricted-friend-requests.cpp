@@ -25,13 +25,7 @@ public:
             parent[i] = i;
         }
         vector<int> rank(n+1);
-        vector<vector<int>> V(n+1);
-        for(auto &ele : restri){
-            int x = ele[0];
-            int y = ele[1];
-            V[x].push_back(y);
-            V[y].push_back(x);
-        }
+        
         int m = req.size();
         vector<bool> res(m, false);
         for(int i = 0; i < m; i++){
