@@ -13,6 +13,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0764-largest-plus-sign](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0764-largest-plus-sign) |
+| [0813-largest-sum-of-averages](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0813-largest-sum-of-averages) |
 | [0835-image-overlap](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0835-image-overlap) |
 | [1202-smallest-string-with-swaps](https://github.com/amanpatelzx/LeetCode-Question/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/amanpatelzx/LeetCode-Question/tree/master/1254-number-of-closed-islands) |
@@ -103,6 +104,7 @@
 | [0764-largest-plus-sign](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0764-largest-plus-sign) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0790-domino-and-tromino-tiling](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0790-domino-and-tromino-tiling) |
+| [0813-largest-sum-of-averages](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0813-largest-sum-of-averages) |
 | [1143-longest-common-subsequence](https://github.com/amanpatelzx/LeetCode-Question/tree/master/1143-longest-common-subsequence) |
 | [1278-palindrome-partitioning-iii](https://github.com/amanpatelzx/LeetCode-Question/tree/master/1278-palindrome-partitioning-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/amanpatelzx/LeetCode-Question/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -241,6 +243,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0813-largest-sum-of-averages](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0813-largest-sum-of-averages) |
 | [1352-product-of-the-last-k-numbers](https://github.com/amanpatelzx/LeetCode-Question/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/amanpatelzx/LeetCode-Question/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/amanpatelzx/LeetCode-Question/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
