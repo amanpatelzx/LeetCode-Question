@@ -8,6 +8,7 @@
 | [0042-trapping-rain-water](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0042-trapping-rain-water) |
 | [0135-candy](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0135-candy) |
 | [0216-combination-sum-iii](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0216-combination-sum-iii) |
+| [0307-range-sum-query-mutable](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0307-range-sum-query-mutable) |
 | [0312-burst-balloons](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0312-burst-balloons) |
 | [0414-third-maximum-number](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0414-third-maximum-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -301,6 +302,7 @@
 ## Segment Tree
 |  |
 | ------- |
+| [0307-range-sum-query-mutable](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0307-range-sum-query-mutable) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -373,12 +375,14 @@
 ## Binary Indexed Tree
 |  |
 | ------- |
+| [0307-range-sum-query-mutable](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0307-range-sum-query-mutable) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Divide and Conquer
 |  |
 | ------- |
+| [0307-range-sum-query-mutable](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0307-range-sum-query-mutable) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/amanpatelzx/LeetCode-Question/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Union-Find
@@ -459,6 +463,7 @@
 ## Design
 |  |
 | ------- |
+| [0307-range-sum-query-mutable](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0307-range-sum-query-mutable) |
 | [1352-product-of-the-last-k-numbers](https://github.com/amanpatelzx/LeetCode-Question/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/amanpatelzx/LeetCode-Question/tree/master/1357-apply-discount-every-n-orders) |
 ## Data Stream
@@ -506,4 +511,8 @@
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2097-valid-arrangement-of-pairs) |
+## Sqrt Decomposition
+|  |
+| ------- |
+| [0307-range-sum-query-mutable](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0307-range-sum-query-mutable) |
 <!---LeetCode Topics End-->
