@@ -14,6 +14,7 @@
 | [0414-third-maximum-number](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0414-third-maximum-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0673-number-of-longest-increasing-subsequence](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0764-largest-plus-sign](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0764-largest-plus-sign) |
 | [0813-largest-sum-of-averages](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0813-largest-sum-of-averages) |
 | [0835-image-overlap](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0835-image-overlap) |
@@ -108,6 +109,7 @@
 | [0300-longest-increasing-subsequence](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0300-longest-increasing-subsequence) |
 | [0312-burst-balloons](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0312-burst-balloons) |
 | [0583-delete-operation-for-two-strings](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0583-delete-operation-for-two-strings) |
+| [0673-number-of-longest-increasing-subsequence](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0678-valid-parenthesis-string](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0678-valid-parenthesis-string) |
 | [0764-largest-plus-sign](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0764-largest-plus-sign) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -309,6 +311,7 @@
 |  |
 | ------- |
 | [0307-range-sum-query-mutable](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0307-range-sum-query-mutable) |
+| [0673-number-of-longest-increasing-subsequence](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -382,6 +385,7 @@
 |  |
 | ------- |
 | [0307-range-sum-query-mutable](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0307-range-sum-query-mutable) |
+| [0673-number-of-longest-increasing-subsequence](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -529,4 +533,5 @@
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0300-longest-increasing-subsequence) |
+| [0673-number-of-longest-increasing-subsequence](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0673-number-of-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
