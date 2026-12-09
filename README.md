@@ -8,6 +8,7 @@
 | [0042-trapping-rain-water](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0042-trapping-rain-water) |
 | [0135-candy](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0135-candy) |
 | [0216-combination-sum-iii](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0216-combination-sum-iii) |
+| [0300-longest-increasing-subsequence](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0300-longest-increasing-subsequence) |
 | [0307-range-sum-query-mutable](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0307-range-sum-query-mutable) |
 | [0312-burst-balloons](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0312-burst-balloons) |
 | [0414-third-maximum-number](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0414-third-maximum-number) |
@@ -91,6 +92,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0300-longest-increasing-subsequence](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0300-longest-increasing-subsequence) |
 | [1201-ugly-number-iii](https://github.com/amanpatelzx/LeetCode-Question/tree/master/1201-ugly-number-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/amanpatelzx/LeetCode-Question/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/amanpatelzx/LeetCode-Question/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -103,6 +105,7 @@
 | [0022-generate-parentheses](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0042-trapping-rain-water) |
+| [0300-longest-increasing-subsequence](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0300-longest-increasing-subsequence) |
 | [0312-burst-balloons](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0312-burst-balloons) |
 | [0583-delete-operation-for-two-strings](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0583-delete-operation-for-two-strings) |
 | [0678-valid-parenthesis-string](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0678-valid-parenthesis-string) |
@@ -522,4 +525,8 @@
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2301-match-substring-after-replacement) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
