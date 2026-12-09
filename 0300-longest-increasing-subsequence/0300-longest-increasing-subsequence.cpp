@@ -1,22 +1,24 @@
 class Solution {
 public:
-    int dp[2502][2502];
-    int f(vector<int> &nums, int i, int j){
+    int dp[2502];
+    int f(vector<int> &nums, int i){
         int n = nums.size();
-        if(i >= n) return 0;
-        if(dp[i][j+1] != -1) return dp[i][j+1];
+        if(i < 0) return 0;
+        if(dp[i] != -1) return dp[i];
         int res = 0;
-        res = f(nums, i+1, j);
-        if(j == -1){
-            res = max(res , 1 + f(nums, i+1, i));
+        for(int j = 0; j < i; j++){
+            if(nums[j] < nums[i]){
+                res = max(res, 1 + f(nums, j));
+            }
         }
-        else if(nums[i] > nums[j]){
-            res = max(res , 1 + f(nums, i+1, i));
-        }
-        return dp[i][j+1] = res;
+        return dp[i] = res;
     }
     int lengthOfLIS(vector<int>& nums) {
         memset(dp, -1, sizeof(dp));
-        return f(nums, 0, -1);
+        int ans = 0;
+        for(int i = 0; i < nums.size(); i++){
+            ans = max(ans , 1 + f(nums, i));
+        }
+        return ans;
     }
 };
