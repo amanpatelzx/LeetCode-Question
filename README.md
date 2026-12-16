@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0014-longest-common-prefix) |
+| [0015-3sum](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0042-trapping-rain-water) |
 | [0135-candy](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0135-candy) |
 | [0216-combination-sum-iii](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0216-combination-sum-iii) |
@@ -147,6 +148,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0015-3sum) |
 | [0414-third-maximum-number](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0414-third-maximum-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1096-brace-expansion-ii](https://github.com/amanpatelzx/LeetCode-Question/tree/master/1096-brace-expansion-ii) |
@@ -205,6 +207,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0042-trapping-rain-water) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
