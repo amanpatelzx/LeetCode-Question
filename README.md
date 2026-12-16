@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0014-longest-common-prefix) |
 | [0042-trapping-rain-water](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0042-trapping-rain-water) |
 | [0135-candy](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0135-candy) |
@@ -71,6 +72,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0001-two-sum) |
 | [1096-brace-expansion-ii](https://github.com/amanpatelzx/LeetCode-Question/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/amanpatelzx/LeetCode-Question/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/amanpatelzx/LeetCode-Question/tree/master/1357-apply-discount-every-n-orders) |
