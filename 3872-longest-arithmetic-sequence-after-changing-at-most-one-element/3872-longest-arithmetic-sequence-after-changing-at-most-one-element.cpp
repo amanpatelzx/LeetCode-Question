@@ -18,12 +18,12 @@ public:
                     int x = 2*nums[i-1] - nums[i-2];
                     int diff = x - nums[i-1];
                     if(i+1 == n) res = max(res , 1);
-                    if(i+2 == n){
+                    else if(i+2 == n){
                         if(nums[i+1] - x == diff){
                             res = max(res , 2); 
                         }
                     }
-                    if(i+2 < n){
+                    else if(i+2 < n){
                         if(nums[i+1] - x == diff){
                             if(nums[i+2] - nums[i+1] == diff){
                                 res = max(res , 3 + f(nums, i+3, 1, 1));
@@ -36,7 +36,7 @@ public:
                     }
                 }
             }
-            return dp[i][is_choosen][is_changed] = res;
+            
         }
         else{
             res = max(res , f(nums, i+1, is_choosen, is_changed));
@@ -59,7 +59,7 @@ public:
                 res = max(res , 2 + f(nums, i+2, 1, 0));
             }
         }
-        return res;
+        return dp[i][is_choosen][is_changed] = res;;
     }
     int longestArithmetic(vector<int>& nums) {
         n = nums.size();
