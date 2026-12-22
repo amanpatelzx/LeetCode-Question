@@ -92,6 +92,7 @@
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3483-unique-3-digit-even-numbers](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3483-unique-3-digit-even-numbers) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 ## Recursion
 |  |
@@ -164,6 +165,7 @@
 | [2333-minimum-sum-of-squared-difference](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -255,6 +257,7 @@
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3498-reverse-degree-of-a-string](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3498-reverse-degree-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3863-minimum-operations-to-sort-a-string) |
@@ -273,6 +276,7 @@
 | [2333-minimum-sum-of-squared-difference](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -488,6 +492,7 @@
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/amanpatelzx/LeetCode-Question/tree/master/1267-count-servers-that-communicate) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Ordered Set
 |  |
 | ------- |
