@@ -581,4 +581,8 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
