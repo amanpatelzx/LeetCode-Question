@@ -1,70 +1,72 @@
 class Solution {
 public:
-    #define ll long long
-    vector<int> v;
-    ll dp[50003][8];
-    ll f(vector<vector<int>> &arr, int curr, int cnt){
-        int n = arr.size();
-        if(curr >= n || cnt == 0) return 0;
-        if(dp[curr][cnt+2] != -1) return dp[curr][cnt+2];
+    #define ll long long 
+    vector<vector<int>> v;
+    vector<int> arr;
+    ll n;
+    ll dp[50004][5];
+    void merged(vector<int> &v, vector<int> &a){
+        for(auto &ele : a){
+            v.push_back(ele);
+        }
+    }
+    ll f(ll i, ll cnt){
+        if(i >= n) return 0;
+        if(dp[i][cnt] != -1) return dp[i][cnt];
         ll res = 0;
-        res = max(res, f(arr, curr+1, cnt));
-
-        auto it = upper_bound(v.begin(), v.end(), arr[curr][1]);
-        int idx = it - v.begin();
-        res = max(res , arr[curr][3] + f(arr, idx, cnt-1));
-
-        return dp[curr][cnt+2] = res;
+        if(cnt < 4){
+            auto it = upper_bound(arr.begin(), arr.end(), v[i][1]);
+            ll idx = n;
+            if(it != arr.end()) idx = it - arr.begin();
+            res = max(res, v[i][2] + f(idx, cnt+1));
+            res = max(res , f(i+1, cnt));
+        }
+        return dp[i][cnt] = res;
     }
     set<vector<int>> allPath;
-    void get_path(vector<vector<int>> &arr ,int curr , vector<int> &path, ll left, int cnt){
-        // if(!allPath.empty())
-        if(left == 0){
-            vector<int> tmp = path;
+    void get_path(ll i, ll cnt, vector<int> &res, ll ans){
+        if(ans == 0){
+            vector<int> tmp = res;
             sort(tmp.begin(), tmp.end());
             allPath.insert(tmp);
             return;
         }
-        if(curr >= arr.size() || cnt == 0) return;
-        auto it = upper_bound(v.begin(), v.end(), arr[curr][1]);
-        int idx = it - v.begin();
-        ll take = arr[curr][3] + f(arr, idx, cnt-1);
-        ll notTake = f(arr, curr+1, cnt);
-        if(take == left){
-            path.push_back(arr[curr][2]);
-            get_path(arr, idx, path, left - arr[curr][3], cnt-1);
-            path.pop_back();
-        }
-        if(notTake == left){
-            get_path(arr, curr+1, path, left, cnt);
+        if(i >= n) return;
+        if(cnt >= 4) return;
+        if(cnt < 4){
+            auto it = upper_bound(arr.begin(), arr.end(), v[i][1]);
+            ll idx = n;
+            if(it != arr.end()) idx = it - arr.begin();
+            ll tt = v[i][2] + f(idx, cnt+1);
+            if(tt == ans){
+                res.push_back(v[i][3]);
+                get_path(idx, cnt+1, res, ans - v[i][2]);
+                res.pop_back();
+            }
+            get_path(i+1, cnt, res, ans);
         }
     }
-    vector<int> maximumWeight(vector<vector<int>>& intervals) {
-        int n = intervals.size();
-        vector<vector<int>> arr;
-        set<vector<int>> s;
-        for(int i = 0; i < n; i++){
-            if(!s.count({intervals[i][0] ,intervals[i][1] ,intervals[i][2]})){
-                arr.push_back({intervals[i][0] , intervals[i][1], i, intervals[i][2]});
-                s.insert({intervals[i][0] ,intervals[i][1] ,intervals[i][2]});
-            }
-
-        }
-        sort(arr.begin(), arr.end());
+    vector<int> maximumWeight(vector<vector<int>>& inter) {
+        n = inter.size();
         memset(dp, -1, sizeof(dp));
-        // for(int i = 0; i < n; i++){
-        //     cout<<arr[i][0]<<" "<<arr[i][1]<<" "<<arr[i][2]<<" "<<arr[i][3]<<"\n";
-        // }
-        for(int i = 0; i < arr.size(); i++) v.push_back(arr[i][0]);
-        ll res = f(arr, 0 , 4);
-        cout<<"Maximum ans is - > "<<res<<"\n";
-        vector<int> path;
-        get_path(arr, 0, path, res, 4);
-        // sort(allPath.begin(), allPath.end());
-        // for(auto &ele : allPath){
-        //     for(auto &it : ele) cout<<it<<" ";
-        //     cout<<"\n";
-        // }
-        return *(allPath.begin());
+        //sort(inter.begin(), inter.end());
+        set<vector<int>> s;
+        for(ll i = 0; i < n; i++){
+            if(!s.count(inter[i])){
+                v.push_back(inter[i]);
+                v.back().push_back(i);
+                s.insert(inter[i]);
+            }
+        }
+        sort(v.begin(), v.end());
+        n = v.size();
+        for(ll i = 0; i < n; i++){
+            arr.push_back(v[i][0]);
+        }
+        ll ans = f(0, 0);
+        vector<int> res;
+        get_path(0, 0, res, ans);
+        sort(res.begin(), res.end());
+        return *allPath.begin();
     }
 };
