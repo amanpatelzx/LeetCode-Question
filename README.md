@@ -202,6 +202,7 @@
 | [2409-count-days-spent-together](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2409-count-days-spent-together) |
 | [3360-stone-removal-game](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3426-manhattan-distances-of-all-arrangements-of-pieces](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3426-manhattan-distances-of-all-arrangements-of-pieces) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3525-find-x-value-of-array-ii](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3525-find-x-value-of-array-ii) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -294,6 +295,7 @@
 | [1201-ugly-number-iii](https://github.com/amanpatelzx/LeetCode-Question/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/amanpatelzx/LeetCode-Question/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/amanpatelzx/LeetCode-Question/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
+| [3426-manhattan-distances-of-all-arrangements-of-pieces](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3426-manhattan-distances-of-all-arrangements-of-pieces) |
 | [4002-count-valid-sequences](https://github.com/amanpatelzx/LeetCode-Question/tree/master/4002-count-valid-sequences) |
 ## Prefix Sum
 |  |
