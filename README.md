@@ -149,6 +149,7 @@
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3082-find-the-sum-of-the-power-of-all-subsequences](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3082-find-the-sum-of-the-power-of-all-subsequences) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
+| [3490-count-beautiful-numbers](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3490-count-beautiful-numbers) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3519-count-numbers-with-non-decreasing-digits](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3519-count-numbers-with-non-decreasing-digits) |
