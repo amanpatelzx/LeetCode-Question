@@ -151,6 +151,7 @@
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3519-count-numbers-with-non-decreasing-digits](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3519-count-numbers-with-non-decreasing-digits) |
 | [3665-twisted-mirror-path-count](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3693-climbing-stairs-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -207,6 +208,7 @@
 | [3411-maximum-subarray-with-equal-products](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3426-manhattan-distances-of-all-arrangements-of-pieces](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3426-manhattan-distances-of-all-arrangements-of-pieces) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3519-count-numbers-with-non-decreasing-digits](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3519-count-numbers-with-non-decreasing-digits) |
 | [3525-find-x-value-of-array-ii](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3525-find-x-value-of-array-ii) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3723-maximize-sum-of-squares-of-digits) |
@@ -267,6 +269,7 @@
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3498-reverse-degree-of-a-string](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3498-reverse-degree-of-a-string) |
+| [3519-count-numbers-with-non-decreasing-digits](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3519-count-numbers-with-non-decreasing-digits) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3841-palindromic-path-queries-in-a-tree) |
