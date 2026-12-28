@@ -146,6 +146,7 @@
 | [2262-total-appeal-of-a-string](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2262-total-appeal-of-a-string) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [2719-count-of-integers](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2719-count-of-integers) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3082-find-the-sum-of-the-power-of-all-subsequences](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3082-find-the-sum-of-the-power-of-all-subsequences) |
@@ -206,6 +207,7 @@
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/amanpatelzx/LeetCode-Question/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/amanpatelzx/LeetCode-Question/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [2409-count-days-spent-together](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2409-count-days-spent-together) |
+| [2719-count-of-integers](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2719-count-of-integers) |
 | [3360-stone-removal-game](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3426-manhattan-distances-of-all-arrangements-of-pieces](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3426-manhattan-distances-of-all-arrangements-of-pieces) |
@@ -268,6 +270,7 @@
 | [2301-match-substring-after-replacement](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2409-count-days-spent-together) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [2719-count-of-integers](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2719-count-of-integers) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3498-reverse-degree-of-a-string](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3498-reverse-degree-of-a-string) |
