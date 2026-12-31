@@ -512,6 +512,7 @@
 | ------- |
 | [0787-cheapest-flights-within-k-stops](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/amanpatelzx/LeetCode-Question/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1791-find-center-of-star-graph](https://github.com/amanpatelzx/LeetCode-Question/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2097-valid-arrangement-of-pairs) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
