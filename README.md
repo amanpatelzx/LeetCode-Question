@@ -115,6 +115,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0300-longest-increasing-subsequence) |
 | [1201-ugly-number-iii](https://github.com/amanpatelzx/LeetCode-Question/tree/master/1201-ugly-number-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/amanpatelzx/LeetCode-Question/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -626,4 +627,8 @@
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
