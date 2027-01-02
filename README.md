@@ -132,6 +132,7 @@
 | [0042-trapping-rain-water](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0042-trapping-rain-water) |
 | [0300-longest-increasing-subsequence](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0300-longest-increasing-subsequence) |
 | [0312-burst-balloons](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0312-burst-balloons) |
+| [0357-count-numbers-with-unique-digits](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0357-count-numbers-with-unique-digits) |
 | [0583-delete-operation-for-two-strings](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0583-delete-operation-for-two-strings) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0678-valid-parenthesis-string](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0678-valid-parenthesis-string) |
@@ -202,6 +203,7 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0319-bulb-switcher) |
+| [0357-count-numbers-with-unique-digits](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0357-count-numbers-with-unique-digits) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0672-bulb-switcher-ii](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0672-bulb-switcher-ii) |
@@ -391,6 +393,7 @@
 | [0022-generate-parentheses](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0022-generate-parentheses) |
 | [0216-combination-sum-iii](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0216-combination-sum-iii) |
 | [0301-remove-invalid-parentheses](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0301-remove-invalid-parentheses) |
+| [0357-count-numbers-with-unique-digits](https://github.com/amanpatelzx/LeetCode-Question/tree/master/0357-count-numbers-with-unique-digits) |
 | [1096-brace-expansion-ii](https://github.com/amanpatelzx/LeetCode-Question/tree/master/1096-brace-expansion-ii) |
 ## Knapsack Problem
 |  |
