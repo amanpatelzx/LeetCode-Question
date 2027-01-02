@@ -168,6 +168,7 @@
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [3966-count-good-integers-in-a-range](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3966-count-good-integers-in-a-range) |
 ## Sorting
 |  |
 | ------- |
@@ -231,6 +232,7 @@
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3886-sum-of-sortable-integers](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3886-sum-of-sortable-integers) |
 | [3894-traffic-signal-color](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3894-traffic-signal-color) |
+| [3966-count-good-integers-in-a-range](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3966-count-good-integers-in-a-range) |
 | [4002-count-valid-sequences](https://github.com/amanpatelzx/LeetCode-Question/tree/master/4002-count-valid-sequences) |
 ## Geometry
 |  |
