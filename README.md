@@ -166,6 +166,7 @@
 | [3665-twisted-mirror-path-count](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3693-climbing-stairs-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3869-count-fancy-numbers-in-a-range](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3869-count-fancy-numbers-in-a-range) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3966-count-good-integers-in-a-range](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3966-count-good-integers-in-a-range) |
@@ -230,6 +231,7 @@
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3869-count-fancy-numbers-in-a-range](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3869-count-fancy-numbers-in-a-range) |
 | [3886-sum-of-sortable-integers](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3886-sum-of-sortable-integers) |
 | [3894-traffic-signal-color](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3894-traffic-signal-color) |
 | [3966-count-good-integers-in-a-range](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3966-count-good-integers-in-a-range) |
