@@ -151,6 +151,7 @@
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2262-total-appeal-of-a-string](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2262-total-appeal-of-a-string) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2376-count-special-integers](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2376-count-special-integers) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2719-count-of-integers](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2719-count-of-integers) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -214,6 +215,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/amanpatelzx/LeetCode-Question/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/amanpatelzx/LeetCode-Question/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/amanpatelzx/LeetCode-Question/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
+| [2376-count-special-integers](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2376-count-special-integers) |
 | [2409-count-days-spent-together](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2409-count-days-spent-together) |
 | [2719-count-of-integers](https://github.com/amanpatelzx/LeetCode-Question/tree/master/2719-count-of-integers) |
 | [3360-stone-removal-game](https://github.com/amanpatelzx/LeetCode-Question/tree/master/3360-stone-removal-game) |
